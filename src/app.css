@@ -1,0 +1,16 @@
+.bigDiv {
+  display: flex;
+  align-self: auto;
+}
+.bigDiv > div {
+  margin: 2rem;
+}
+body {
+  background-color: grey;
+  color: white;
+}
+li {
+  margin: 0.5rem;
+  border-bottom: white 1px solid;
+  align-self: auto;
+}
